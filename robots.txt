@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cokoo.in/sitemap.xml

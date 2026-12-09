@@ -1,0 +1,23 @@
+# Cokoo
+
+> Cokoo (https://cokoo.in) is a free browser game for learning new facts and playing with friends: a swipeable feed of 5,000+ quiz questions that adapts to your level, brain teasers like 9x9 Sudoku, arcade high-score games, and pass-the-phone party games.
+
+- [Play Cokoo](https://cokoo.in/): the game itself (needs JavaScript)
+- [About Cokoo](https://cokoo.in/about.html): what's in the game, categories and sample questions
+- [Privacy policy](https://cokoo.in/privacy.html)
+
+## Quiz categories
+- Odd One Out: spot the one that doesn’t belong
+- History: dates and turning points from ancient times to today
+- Literature: authors, novels and famous characters
+- Flags: flags, countries and capitals of the world
+- Landmarks: famous buildings and wonders and where they are
+- Emoji Decode: decode movies, phrases and songs written in emoji
+- Pop Check: apps, movies, music and games
+- School Smarts: maths, science, words and elements
+- Which Came First?: which of two things came first
+- Name That Tune: hear a melody and name it
+
+## Games
+- Arcade: Planet Fuse, Stack Up, Merge Rush
+- Party (one phone, 3-15 players): Who's Faking?, Nightfall
