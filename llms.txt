@@ -20,4 +20,4 @@
 
 ## Games
 - Arcade: Space Flap, Planet Fuse, Stack Up, Merge Rush
-- Party (one phone, 3-15 players): Who's Faking?, Nightfall
+- Party (one phone): Who's Faking? (3-12 players), Air Hockey (2 players or vs bot), Nightfall (5-15 players)
