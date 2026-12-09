@@ -19,5 +19,5 @@
 - Name That Tune: hear a melody and name it
 
 ## Games
-- Arcade: Planet Fuse, Stack Up, Merge Rush
+- Arcade: Space Flap, Planet Fuse, Stack Up, Merge Rush
 - Party (one phone, 3-15 players): Who's Faking?, Nightfall
