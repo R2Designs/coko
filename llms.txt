@@ -1,10 +1,22 @@
 # Cokoo
 
-> Cokoo (https://cokoo.in) is a free browser game for learning new facts and playing with friends: a swipeable feed of 5,000+ quiz questions that adapts to your level, brain teasers like 9x9 Sudoku, arcade high-score games, and pass-the-phone party games.
+> Cokoo (https://cokoo.in) is a free brain-sharpening game for kids and families: learn new facts and play with friends: a swipeable feed of 5,000+ quiz questions that adapts to your level, brain teasers like 9x9 Sudoku, arcade high-score games, and pass-the-phone party games.
 
 - [Play Cokoo](https://cokoo.in/): the game itself (needs JavaScript)
 - [About Cokoo](https://cokoo.in/about.html): what's in the game, categories and sample questions
+- [Brain games for kids](https://cokoo.in/games/): single-player arcade and puzzle games
+- [Party games](https://cokoo.in/party-games/): pass-the-phone games for 2-15 players
 - [Privacy policy](https://cokoo.in/privacy.html)
+
+## Game pages
+- [Space Flap](https://cokoo.in/space-flap/): Tap to fire the thruster and fly a little rocket through the gaps between space gates.
+- [Planet Fuse](https://cokoo.in/planet-fuse/): Drop planets into the dock. Two of the same fuse into a bigger one. Can you grow a sun?
+- [Stack Up](https://cokoo.in/stack-up/): Tap to drop each sliding block and build the tallest tower you can.
+- [Merge Rush](https://cokoo.in/merge-rush/): Swipe to slide number tiles. Matching numbers merge into their sum. Two minutes on the clock.
+- [Who’s Faking?](https://cokoo.in/whos-faking/): Everyone gets the same secret word except one player, the Faker. Give clues and sniff them out.
+- [Air Hockey](https://cokoo.in/air-hockey/): Lay the phone flat between you and smash the puck into your rival’s goal. First to 10 wins.
+- [Orbit Burst](https://cokoo.in/orbit-burst/): Add cores to a grid until cells burst, setting off chain reactions that steal your rivals’ cells.
+- [Nightfall](https://cokoo.in/nightfall/): Hidden roles for a group: shadows hunt by night, the village talks and votes by day.
 
 ## Quiz categories
 - Odd One Out: spot the one that doesn’t belong
